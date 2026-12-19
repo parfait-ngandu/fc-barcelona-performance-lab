@@ -1,0 +1,16 @@
+pandas
+numpy
+matplotlib
+seaborn
+plotly
+mplsoccer
+scikit-learn
+requests
+beautifulsoup4
+statsbombpy
+sqlalchemy
+psycopg2-binary
+jupyter
+ipykernel
+python-dotenv
+pyarrow
